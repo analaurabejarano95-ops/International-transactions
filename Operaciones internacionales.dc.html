@@ -84,7 +84,7 @@ class Component extends DCLogic {
       mtcn,
       setMtcn: e => this.setState({ mtcn: e.target.value.replace(/\D/g, '').slice(0, 10) }),
       mtcnOff: !ok1, mtcnBg: ok1 ? '#1E1E23' : '#E5E4E4', mtcnFg: ok1 ? '#FAFAFA' : '#ADADAD',
-      goCobrar: () => { if (!ok1) return; sessionStorage.setItem('bk_mtcn', mtcn); window.location.href = 'Remesas.dc.html'; },
+      goCobrar: () => {},
       countryLabel: menu ? 'Selecciona un país' : (country || 'Seleccionar país'),
       trigH: menu ? 44 : 40, trigBorder: menu ? '1.5px solid #1E1E23' : '0', trigRadius: menu ? '8px' : '0', trigPad: menu ? '0 12px' : '0 0 4px',
       countryOff: !ok2, countryBg: ok2 ? '#1E1E23' : '#E5E4E4', countryFg: ok2 ? '#FAFAFA' : '#ADADAD',
