@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="_ds/bankaool-design-system-e4a58535-11ab-47ad-9339-673141d69251/colors_and_type.css">
+<link rel="stylesheet" href="_ds/bankaool-design-system-e4a58535-11ab-47ad-9339-673141d69251/preview/_preview.css">
+<script src="_ds/bankaool-design-system-e4a58535-11ab-47ad-9339-673141d69251/_ds_bundle.js"></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap">
+<style>body{font-family:Poppins,sans-serif;margin:0;background:#E5E4E4}a{color:#1E1E23}a:hover{color:#707070}button{font-family:inherit}@keyframes bkpulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.86);opacity:.55}}</style>
+</helmet>
+<div style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;box-sizing:border-box;font-family:Poppins,sans-serif">
+<div data-screen-label="Cobro 01 Remesas" style="position:relative;width:390px;height:844px;background:#FAFAFA;border-radius:44px;overflow:hidden;box-shadow:0 0 0 1px #E5E4E4,0 24px 60px rgba(30,30,35,.18);color:#1E1E23">
+  <div style="position:absolute;inset:0;overflow-y:auto;padding-bottom:130px;scrollbar-width:none">
+    <div style="background:#FFF5D1;padding:0 24px 28px">
+      <div style="height:54px;display:flex;align-items:flex-end;justify-content:space-between;padding:0 14px 6px;font-weight:600;font-size:16px;margin:0 -24px">
+        <span>9:41</span>
+        <span style="display:flex;gap:6px;align-items:center"><svg width="18" height="12" viewBox="0 0 18 12" fill="#1E1E23"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5" width="3" height="7" rx="1"/><rect x="10" y="2.5" width="3" height="9.5" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1" opacity=".3"/></svg><svg width="26" height="12" viewBox="0 0 26 12"><rect x=".5" y=".5" width="22" height="11" rx="3.5" fill="none" stroke="#1E1E23" opacity=".4"/><rect x="2" y="2" width="19" height="8" rx="2" fill="#1E1E23"/></svg></span>
+      </div>
+      <div style="display:flex;align-items:center;justify-content:space-between;height:48px;margin:0 -12px">
+        <a href="Operaciones internacionales.dc.html" aria-label="Volver" style="width:44px;height:44px;display:flex;align-items:center;justify-content:center;color:#1E1E23"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></a>
+        <div style="display:flex;align-items:center;gap:8px;font-weight:600;font-size:14px">Ayuda
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1E1E23" stroke-width="1.6" stroke-linejoin="round"><path d="M12 3a9 9 0 00-7.700 13.600L3 21l4.500-1.200A9 9 0 1012 3z"/><path d="M9 8.500c0 3.500 3 6.500 6.500 6.500l1-2-2.200-1-1 1c-1-.5-2-1.500-2.500-2.500l1-1-1-2.200z" fill="#1E1E23" stroke="none"/></svg>
+          <a href="Home.dc.html" aria-label="Cerrar" style="width:44px;height:44px;display:flex;align-items:center;justify-content:center;color:#1E1E23"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg></a>
+        </div>
+      </div>
+      <div style="margin-top:4px;width:52px;height:52px;border-radius:9999px;background:#FFEDA8;display:flex;align-items:center;justify-content:center"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1E1E23" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7.500v5.500M12 16.300v.1"/></svg></div>
+      <h1 style="margin:20px 0 0;font-weight:700;font-size:32px;line-height:38px">Remesas</h1>
+      <div style="margin-top:20px;background:#FAFAFA;border-radius:12px;padding:20px 16px;display:flex;align-items:baseline;justify-content:space-between">
+        <span style="font-size:16px;line-height:22px">Recibes</span><span style="font-weight:700;font-size:20px;line-height:26px">$482.50 MXN</span>
+      </div>
+      <div style="margin-top:14px;background:#2B2B2F;border-radius:12px;padding:16px;display:flex;align-items:center;gap:20px;color:#FAFAFA">
+        <img src="assets/wu-logo.png" alt="Western Union" style="width:36px;height:36px;flex:none;border-radius:9999px;display:block">
+        <div style="flex:1;min-width:0"><div style="font-weight:600;font-size:14px;line-height:20px">{{ mtcn }}</div><div style="font-size:14px;line-height:20px">Número de seguimiento (MTCN)</div></div>
+      </div>
+    </div>
+    <div style="padding:24px 24px 0;display:flex;flex-direction:column;gap:14px">
+      <div style="font-weight:600;font-size:16px;line-height:22px">Cuenta a depositar:</div>
+      <div style="border:1.5px solid #1E1E23;border-radius:12px;height:70px;padding:0 12px;display:flex;align-items:center;gap:12px;box-sizing:border-box">
+        <div style="flex:1"><div style="font-weight:700;font-size:16px;line-height:22px">Cuenta</div><div style="font-size:13px">**3456</div></div>
+        <div style="text-align:right"><div style="font-weight:700;font-size:20px;line-height:26px">$4,000,000.00</div><div style="font-size:13px">Saldo disponible</div></div>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1E1E23" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+      </div>
+      <sc-for list="{{ rows }}" as="r" hint-placeholder-count="4">
+        <div style="display:flex;justify-content:space-between;gap:12px;font-size:16px;line-height:22px"><span style="color:#707070">{{ r.k }}</span><span style="font-weight:600;text-align:right">{{ r.v }}</span></div>
+      </sc-for>
+    </div>
+  </div>
+  <div style="position:absolute;left:0;right:0;bottom:0;height:128px;background:linear-gradient(180deg,rgba(250,250,250,0),#FAFAFA 40%);pointer-events:none"></div>
+  <div style="position:absolute;left:24px;right:24px;bottom:40px">
+    <button onClick="{{ receive }}" style="width:100%;height:64px;border-radius:9999px;border:0;background:#1E1E23;color:#FAFAFA;font-weight:700;font-size:16px;cursor:pointer">Recibir dinero</button>
+  </div>
+  <div style="position:absolute;left:50%;bottom:8px;transform:translateX(-50%);width:134px;height:5px;border-radius:9999px;background:#1E1E23"></div>
+  <sc-if value="{{ loading }}" hint-placeholder-val="{{ false }}">
+    <div role="status" aria-label="Procesando cobro" style="position:absolute;inset:0;z-index:10;background:rgba(250,250,250,.9);display:flex;align-items:center;justify-content:center">{{ loader }}</div>
+  </sc-if>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { loading: false };
+  renderVals() {
+    let m = null;
+    try { m = sessionStorage.getItem('bk_mtcn'); } catch (e) {}
+    return {
+      mtcn: m || '3012410231',
+      rows: [
+        { k: 'Fecha de envío', v: '20 dic. 2025, 11:30 h' },
+        { k: 'Tasa de cambio', v: '1 USD = 0.054 MXN' },
+        { k: 'Quien envía', v: 'José Daniel López Méndez' },
+        { k: 'País de envío', v: 'Estados Unidos' },
+      ],
+      loading: !!this.state.loading,
+      loader: React.createElement('img', { src: 'assets/logotype-black.svg', alt: '', style: { width: 92, height: 'auto', animation: 'bkpulse 1.2s cubic-bezier(.2,0,0,1) infinite' } }),
+      receive: () => { if (this.state.loading) return; this.setState({ loading: true }); setTimeout(() => { window.location.href = 'Cobro exitoso.dc.html'; }, 2200); },
+    };
+  }
+}
+</script>
+</body>
+</html>
